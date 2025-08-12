@@ -2,7 +2,7 @@
 
 [数据来源](https://lbs.qq.com/service/webService/webServiceGuide/search/webServiceDistrict)
 
-![腾讯数据集](./datasource/img/lbs_snip.png)
+![腾讯数据集](https://github.com/sdlbp/tencent-district-code/blob/master/datasource/img/lbs_snip.png?raw=true)
 
 
 ## 安装

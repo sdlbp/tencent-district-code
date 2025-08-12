@@ -2,7 +2,7 @@
   "name": "tencent-district-code",
   "private": false,
   "packageManager": "pnpm@8.0.0",
-  "version": "250308.0.0-beta.2",
+  "version": "250308.0.0-beta.3",
   "description": "",
   "main": "./dist/cjs/tencent-district-code.js",
   "module": "./dist/es/tencent-district-code.js",
